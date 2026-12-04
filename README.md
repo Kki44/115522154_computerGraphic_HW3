@@ -14,21 +14,13 @@
 
 ## Screenshot
 
-| Rotation X | Rotation Y | Rotation Z |
-|:---:|:---:|:---:|
-| <img src="screenshots/rotation_x.png" width="250"> | <img src="screenshots/rotation_y.png" width="250"> | <img src="screenshots/rotation_z.png" width="250"> |
 
-| Translation | Scaling | Perspective Rendering |
-|:---:|:---:|:---:|
-| <img src="screenshots/translation.png" width="250"> | <img src="screenshots/scaling.png" width="250"> | <img src="screenshots/perspective.png" width="250"> |
 
-| Depth Buffer | Camera Control |
+| Depth Buffer | Others |
 |:---:|:---:|
-| <img src="screenshots/depth_buffer.png" width="350"> | <img src="screenshots/camera_control.png" width="350"> |
+| <img src="screenshots/depth buffer.png" width="350"> | <img src="screenshots/others.png" width="350"> |
 
-| Before Backface Culling | After Backface Culling |
-|:---:|:---:|
-| <img src="screenshots/before_backface_culling.png" width="350"> | <img src="screenshots/after_backface_culling.png" width="350"> |
+
 
 ### Bonus: 3D Clipping
 
@@ -118,23 +110,14 @@ I use linear interpolation to calculate the intersection in homogeneous coordina
 
 This prevents wireframe edges from extending outside the visible clipping region. The bonus implementation was developed with AI assistance.
 
-## How to Run
-
-1. Open `HW3.pde` in Processing with the other project files in the same sketch folder.
-2. Click Run and use the model loading control to select an `.obj` file.
-3. Select a model in the Hierarchy and use the Inspector to change its position, rotation, and scale.
-4. Use W, A, S, D, Q, and E to move the camera.
-5. Use the debug display to inspect the wireframe, backface culling, and 3D clipping.
 
 ## Notes
 
-- Complex OBJ models with many triangles may run more slowly because the project uses software rendering.
-- Depth buffer rendering and all six clipping boundaries still need final visual verification.
+ Complex OBJ models with many triangles may run more slowly .
+
 
 ## LLM Assistance
 
 I used ChatGPT to help me understand the model, view, and projection matrices, the plane equation for depth calculation, camera control, and backface culling. It also helped me debug code issues and improve the English descriptions and organization of this README.md.
 
-For the Bonus: 3D Clipping task, I used ChatGPT to assist with the implementation, including the clipping code, the six clipping planes, and the intersection formulas. The bonus code was AI-assisted rather than written entirely by myself.
-
-I worked through the required tasks step by step and tested the project in Processing. Final verification of the remaining rendering issues is still needed.
+For the Bonus: 3D Clipping task, I used ChatGPT to assist with the implementation, including the clipping code, the six clipping planes, and the intersection formulas. 

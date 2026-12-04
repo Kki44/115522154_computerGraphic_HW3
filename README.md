@@ -21,13 +21,6 @@
 | <img src="screenshots/depth buffer.png" width="350"> | <img src="screenshots/others.png" width="350"> |
 
 
-
-### Bonus: 3D Clipping
-
-| Before 3D Clipping | After 3D Clipping |
-|:---:|:---:|
-| <img src="screenshots/before_3d_clipping.png" width="350"> | <img src="screenshots/after_3d_clipping.png" width="350"> |
-
 ## Implementation
 
 ### Transformation Matrix

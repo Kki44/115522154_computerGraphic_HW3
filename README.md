@@ -18,7 +18,7 @@
 
 | Depth Buffer | Others |
 |:---:|:---:|
-| <img src="screenshots/depth buffer.png" width="350"> | <img src="screenshots/others.png" width="350"> |
+| <img src="screenshots/depth buffer.PNG" width="350"> | <img src="screenshots/others.PNG" width="350"> |
 
 
 ## Implementation
